@@ -1,0 +1,70 @@
+# === AI 主流核心（18 条，默认启用，必须排在 Microsoft.list 之前）===
+# OpenAI / ChatGPT
+DOMAIN-SUFFIX,openai.com,AI
+DOMAIN-SUFFIX,chatgpt.com,AI
+DOMAIN-SUFFIX,oaistatic.com,AI
+DOMAIN-SUFFIX,oaiusercontent.com,AI
+
+# Anthropic / Claude
+DOMAIN-SUFFIX,anthropic.com,AI
+DOMAIN-SUFFIX,claude.ai,AI
+DOMAIN-SUFFIX,claude.com,AI
+
+# Google AI
+DOMAIN,gemini.google.com,AI
+DOMAIN,aistudio.google.com,AI
+DOMAIN,notebooklm.google.com,AI
+DOMAIN,generativelanguage.googleapis.com,AI
+DOMAIN,aiplatform.googleapis.com,AI
+DOMAIN-SUFFIX,ai.google.dev,AI
+
+# xAI / Grok
+DOMAIN-SUFFIX,x.ai,AI
+DOMAIN-SUFFIX,grok.com,AI
+
+# 其他头部通用助手
+DOMAIN-SUFFIX,perplexity.ai,AI
+DOMAIN,copilot.microsoft.com,AI
+DOMAIN-SUFFIX,meta.ai,AI
+
+# === AI 按需备选（17 条，默认注释；用到哪条去掉行首 "# "）===
+# AI 编程
+# DOMAIN-SUFFIX,cursor.com,AI
+# DOMAIN-SUFFIX,cursor.sh,AI
+# DOMAIN-SUFFIX,githubcopilot.com,AI
+# DOMAIN-SUFFIX,devin.ai,AI
+# DOMAIN-SUFFIX,v0.dev,AI
+# 多模态（画图 / 视频 / 音频）
+# DOMAIN-SUFFIX,midjourney.com,AI
+# DOMAIN-SUFFIX,runwayml.com,AI
+# DOMAIN-SUFFIX,suno.com,AI
+# DOMAIN-SUFFIX,elevenlabs.io,AI
+# DOMAIN-SUFFIX,pika.art,AI
+# DOMAIN-SUFFIX,lumalabs.ai,AI
+# 聚合 / 开源模型 / 翻译 / 角色
+# DOMAIN-SUFFIX,huggingface.co,AI
+# DOMAIN-SUFFIX,openrouter.ai,AI
+# DOMAIN-SUFFIX,poe.com,AI
+# DOMAIN-SUFFIX,mistral.ai,AI
+# DOMAIN-SUFFIX,deepl.com,AI
+# DOMAIN-SUFFIX,character.ai,AI
+
+# === 声网与实时音视频直连（4 条）===
+DOMAIN-SUFFIX,agora.io,DIRECT
+DOMAIN-SUFFIX,sd-rtn.com,DIRECT
+DOMAIN-SUFFIX,rtnsvc.com,DIRECT
+DOMAIN-SUFFIX,rtesvc.com,DIRECT
+
+# === 局域网与保留地址直连（4 条，通用 CIDR 写法）===
+IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+
+# === 远程规则集（3 条，注意 cncidr.txt 不要加 no-resolve）===
+RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/cncidr.txt,DIRECT
+
+# === 兜底（1 条）===
+FINAL,Proxy
