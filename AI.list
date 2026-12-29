@@ -1,0 +1,50 @@
+# === AI 主流核心（18 条，默认启用；纯匹配项，不含策略名）===
+# OpenAI / ChatGPT
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+
+# Anthropic / Claude
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+
+# Google AI
+DOMAIN,gemini.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,notebooklm.google.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-SUFFIX,ai.google.dev
+
+# xAI / Grok
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+
+# 其他头部通用助手
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,meta.ai
+
+# === AI 按需备选（17 条，默认注释；用到哪条去掉行首 "# "）===
+# AI 编程
+# DOMAIN-SUFFIX,cursor.com
+# DOMAIN-SUFFIX,cursor.sh
+# DOMAIN-SUFFIX,githubcopilot.com
+# DOMAIN-SUFFIX,devin.ai
+# DOMAIN-SUFFIX,v0.dev
+# 多模态（画图 / 视频 / 音频）
+# DOMAIN-SUFFIX,midjourney.com
+# DOMAIN-SUFFIX,runwayml.com
+# DOMAIN-SUFFIX,suno.com
+# DOMAIN-SUFFIX,elevenlabs.io
+# DOMAIN-SUFFIX,pika.art
+# DOMAIN-SUFFIX,lumalabs.ai
+# 聚合 / 开源模型 / 翻译 / 角色
+# DOMAIN-SUFFIX,huggingface.co
+# DOMAIN-SUFFIX,openrouter.ai
+# DOMAIN-SUFFIX,poe.com
+# DOMAIN-SUFFIX,mistral.ai
+# DOMAIN-SUFFIX,deepl.com
+# DOMAIN-SUFFIX,character.ai
